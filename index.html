@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bina ART | Sale & Rent Clothes</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand-logo {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #bdc3c7;
+        }
+
+        .logo-text h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .logo-text p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+            color: #bdc3c7;
+        }
+
+        .top-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: 0.3s;
+        }
+
+        .btn-call { background-color: #e74c3c; }
+        .btn-call:hover { background-color: #c0392b; }
+        
+        .btn-fb { background-color: #1877F2; }
+        .btn-fb:hover { background-color: #145dbf; }
+
+        .btn-wa { background-color: #25D366; }
+        .btn-wa:hover { background-color: #1ebe57; }
+
+        /* Categories & Grid */
+        .category-section {
+            padding: 30px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .category-title {
+            text-align: center;
+            font-size: 24px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        /* Product Cards */
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-bottom: 1px solid #eee;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin: 0 0 15px 0;
+            color: #333;
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-decoration: none;
+            z-index: 1000;
+            transition: transform 0.3s;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+            line-height: 1.8;
+        }
+
+        footer p { margin: 5px 0; }
+
+        /* Responsive Design / Mobile Adjustments */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            
+            .logo-container {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .top-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+                box-sizing: border-box;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-wa {
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo-container">
+            <img src="https://scontent.fccu4-3.fna.fbcdn.net/v/t39.30808-6/272881851_100812859189875_6949815127425258075_n.jpg?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s500x500&_nc_cat=110&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=g1eRNjLQ4OEQ7kNvwHfI_4y&_nc_oc=Adryv9Qy5pJYARX0reT2LyRSy-v10ZnRruwMW4QoDxysezeGEikA9P9nqqQMkGGJlnpa1w0K5GnEq305f7zwN9uL&_nc_zt=23&_nc_ht=scontent.fccu4-3.fna&_nc_gid=veX06yevZVQ6UNHp5-pjeQ&_nc_ss=7b2a8&oh=00_AQDpEC5hYJVz0i7P-mGUjYi0DRgNR7AkXD_thJe3_hzmHA&oe=6A52E791" alt="Bina ART Logo" class="brand-logo">
+            <div class="logo-text">
+                <h1>Bina ART</h1>
+                <p>Premium Clothes for Sale & Rent</p>
+            </div>
+        </div>
+        <div class="top-buttons">
+            <a href="tel:+916291952935" class="btn btn-call">📞 Call Now</a>
+            <a href="https://www.facebook.com/binaartkalighat" target="_blank" class="btn btn-fb">📘 Facebook Page</a>
+        </div>
+    </header>
+
+    <!-- Category 1: Dancing Clothes -->
+    <section class="category-section">
+        <h2 class="category-title">💃 Clothes for Dancing</h2>
+        <div class="product-grid">
+            
+            <!-- Bharatanatyam -->
+            <div class="product-card">
+                <img src="https://cdn.britannica.com/92/189592-050-5023ACF5/dancer-dance-natyam-Indian-Bharata.jpg" alt="Bharatanatyam Dress">
+                <div class="product-info">
+                    <h3>Bharatanatyam</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Bharatanatyam%20dress%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Kathak -->
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7PtTqfaW_gFmFOkR07f3EDFd4p1w9iqESk1Ns0G5HkQ&s=10" alt="Kathak Dress">
+                <div class="product-info">
+                    <h3>Kathak</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Kathak%20dress%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Kathakali -->
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4MPYKhgD99tNPHf49RykInQoUl8FoUgCd4Qp52J1zQ&s=10" alt="Kathakali Dress">
+                <div class="product-info">
+                    <h3>Kathakali</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Kathakali%20dress%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Kuchipudi -->
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7TH_wgyLSrkGybxgVzdwUZT3R8S8gYxl2TAYfGzs4-w&s=10" alt="Kuchipudi Dress">
+                <div class="product-info">
+                    <h3>Kuchipudi</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Kuchipudi%20dress%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Category 2: Acting Clothes -->
+    <section class="category-section">
+        <h2 class="category-title">🎭 Clothes for Acting</h2>
+        <div class="product-grid">
+            
+            <!-- Santa -->
+            <div class="product-card">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHWIKzVgPPUb2_MYilzoTEGcSSkz6wC6BoUKcKPU4CrCWC7wc5xMoCvK_8pKf55n4aDFP6tMfJHWmAoIvYwAKRO3UoLG9a0uMqCLzl33IUA8P0XJvDWk6svMFuZaxPZAJxrVupu=s680-w680-h510-rw" alt="Santa Suit">
+                <div class="product-info">
+                    <h3>Santa</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Santa%20suit%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Police -->
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6FJeJMS3kPy3bRQY3X3WGxlvfqlvTOrT8SzOUnATLoV-cCehGkWk4RMo-&s=10" alt="Police Uniform">
+                <div class="product-info">
+                    <h3>Police</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Police%20uniform%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Durga -->
+            <div class="product-card">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGtispXXzcpg45w6j6mdvJLjbVy0HMeRRy8ES0Ma1yHawJzmVBI-5BWxqOXC2XuaOfv9RFzQOH6KE7HFxlnzhZtMc8GQDDskD8bnQZbO1NTBIfPRu7kOdmpa2MncUZWaIZQt_W8XQ=s680-w680-h510-rw" alt="Durga Costume">
+                <div class="product-info">
+                    <h3>Durga</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Durga%20costume%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Mahisasur -->
+            <div class="product-card">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHkognT01IrHfS8c6GWN5owCvr9kPbFJcSabzr7ejGrbfDwhtn5YTZWI0nfNDFAWsyM9kdcQuj5MynJtiv-6tnmMjJynhu9lG4NKLXsTGvQjjqzqM-mVjjoS4gu9i0Mlp4FnOyu=s680-w680-h510-rw" alt="Mahisasur Costume">
+                <div class="product-info">
+                    <h3>Mahisasur</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Mahisasur%20costume%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+            <!-- Netaji -->
+            <div class="product-card">
+                <img src="https://m.media-amazon.com/images/I/61yScF7pQGL._AC_UY350_.jpg" alt="Netaji Uniform">
+                <div class="product-info">
+                    <h3>Netaji</h3>
+                    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART,%20I%20am%20interested%20in%20the%20Netaji%20uniform%20I%20saw%20on%20your%20website." target="_blank" class="btn btn-wa">💬 Message Now</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/916291952935?text=Hello%20Bina%20ART!%20I%20am%20visiting%20your%20website%20and%20have%20an%20inquiry." target="_blank" class="floating-wa" title="Chat with us on WhatsApp">
+        💬
+    </a>
+
+    <!-- Footer Section -->
+    <footer>
+        <h2>Bina ART</h2>
+        <p><strong>Proprietor:</strong> Samir Maity</p>
+        <p><strong>Address:</strong> 103/A, Kalighat Rd, Jatin Das Park, Patuapara, Kalighat, Kolkata, West Bengal 700026, India</p>
+        <p><strong>Phone:</strong> +91 6291952935</p>
+        <p style="margin-top: 20px; font-size: 14px; color: #95a5a6;">&copy; 2026 Bina ART. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
